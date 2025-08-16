@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manhar Gurukkal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="manhar.jpg" type="image/x-icon" sizes="16x16">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+            background-color: #f5f7fa;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            transition: background-color 0.3s;
+        }
+
+        .navbar a:hover {
+            color: #0d6efd !important;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, #c9e4ff, #f8dfff);
+            padding: 80px 0;
+        }
+
+        .hero-img {
+            transition: transform 0.4s ease-in-out;
+            border: 5px solid white;
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-img:hover {
+            transform: scale(1.05);
+        }
+
+        /* About Section */
+        #abouts {
+            background: linear-gradient(135deg, #ffffff, #f9f9f9);
+            padding: 70px 0;
+        }
+
+        /* Skills Section */
+        #skill {
+            background: linear-gradient(135deg, #e3f2fd, #e8f5e9);
+            padding: 70px 0;
+        }
+
+        .progress-bar {
+            transition: width 1.5s ease-in-out;
+        }
+
+        /* Projects Section */
+        #experience {
+            background: linear-gradient(135deg, #fff9c4, #ffe0b2);
+            padding: 70px 0;
+        }
+
+        .card {
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Contact Section */
+        #contact {
+            background: linear-gradient(135deg, #f1f8e9, #fce4ec);
+            padding: 70px 0;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #222, #333);
+            color: white;
+            padding: 30px 0;
+        }
+
+        footer h6 {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Manhar Gurukkal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="#">Home</a>
+                    <a class="nav-link" href="#abouts">About</a>
+                    <a class="nav-link" href="#skill">Skill</a>
+                    <a class="nav-link" href="#experience">Experience</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section text-center">
+        <div class="container">
+            <div class="row align-items-center" data-aos="fade-up">
+                <div class="col-md-6">
+                    <img src="manhar.jpg" alt="image" class="rounded-circle img-fluid hero-img" style="height: 350px; width: 350px;">
+                </div>
+                <div class="col-md-6 mt-4">
+                    <h2>Hi I’m <span class="text-primary">Manhar Gurukkal</span></h2>
+                    <p class="lead">A passionate Python developer crafting beautiful and functional web experiences. I focus on clean design and efficient code to bring ideas to life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="abouts">
+        <div class="container" data-aos="fade-right">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <h3>About Me</h3>
+                    <p>I am a recent BCA graduate from Calicut University, currently working as an intern at Bridgeon. Skilled in HTML (90%), CSS (80%), Bootstrap (75%), and JavaScript (75%). I create clean, responsive, and user-friendly interfaces.</p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <p><strong>Birthday:</strong> 21 May 2003</p>
+                            <p><strong>Residence:</strong> India</p>
+                            <p><strong>Address:</strong> Kerala, Malappuram</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p><strong>Email:</strong> manharck@gmail.com</p>
+                            <p><strong>Phone:</strong> 8330821816</p>
+                            <p><strong>Freelance:</strong> Available</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center" data-aos="zoom-in">
+                    <img src="lap.jpg" alt="Manhar Gurukkal" class="img-fluid rounded-circle shadow-lg" style="max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skill">
+        <div class="container text-center" data-aos="fade-up">
+            <h1>Skills</h1>
+            <div class="my-4">
+                <h5>HTML</h5>
+                <div class="progress"><div class="progress-bar bg-primary" style="width: 90%"></div></div>
+                <h5 class="mt-3">CSS</h5>
+                <div class="progress"><div class="progress-bar bg-success" style="width: 80%"></div></div>
+                <h5 class="mt-3">Bootstrap</h5>
+                <div class="progress"><div class="progress-bar bg-warning" style="width: 75%"></div></div>
+                <h5 class="mt-3">JavaScript</h5>
+                <div class="progress"><div class="progress-bar bg-danger" style="width: 60%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="experience">
+        <div class="container" data-aos="fade-up">
+            <h1 class="text-center mb-5">Projects</h1>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="bank.png" class="card-img-top" alt="Bank App">
+                        <div class="card-body">
+                            <h5>Bank App</h5>
+                            <p>Web-based banking system with deposit, withdrawal, and balance check features.</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="trip.png" class="card-img-top" alt="MakeMyTrip Clone">
+                        <div class="card-body">
+                            <h5>Clone of MakeMyTrip</h5>
+                            <p>Travel booking site replica with search, deals, and responsive design.</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <img src="pot.png" class="card-img-top" alt="Portfolio">
+                        <div class="card-body">
+                            <h5>Portfolio</h5>
+                            <p>Responsive personal portfolio showcasing skills and projects.</p>
+                            <a href="#" class="btn btn-primary">Visit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container" data-aos="fade-up">
+            <h1 class="text-center mb-4">Contact Me</h1>
+            <div class="row g-4">
+                <div class="col-md-5">
+                    <p><img src="google.png" style="height:25px;"> manharck@gmail.com</p>
+                    <p><img src="phn.png" style="height:25px;"> 8330821816</p>
+                    <div class="d-flex gap-2">
+                        <img src="insta.jpg" style="height:30px;">
+                        <img src="whatapp.jpg" style="height:30px;">
+                        <img src="tele.jpg" style="height:30px;">
+                        <img src="linkdn.jpg" style="height:30px;">
+                        <img src="git.jpg" style="height:30px;">
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <form class="p-4 shadow rounded bg-white">
+                        <input type="text" class="form-control mb-3" placeholder="Name">
+                        <input type="tel" class="form-control mb-3" placeholder="Phone">
+                        <input type="email" class="form-control mb-3" placeholder="Email">
+                        <textarea class="form-control mb-3" rows="5" placeholder="Message"></textarea>
+                        <button class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <h6>Thank You for Visiting My Portfolio</h6>
+        <p>I appreciate your time. Feel free to reach out for collaboration or queries.</p>
+        <p>&copy; 2025 Manhar Gurukkal. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000 });
+    </script>
+</body>
+
+</html>
